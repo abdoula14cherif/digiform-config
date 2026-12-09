@@ -43,7 +43,7 @@
   ],
   "unlockAll": false,
   "essai": {
-    "actif": false,
+    "actif": true,
     "jours": 3
   },
   "filigrane": {
