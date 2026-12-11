@@ -1,8 +1,29 @@
 {
-  "premium": [],
-  "unlockAll": true,
+  "premium": [
+    "classique",
+    "elegant",
+    "creatif",
+    "chrono",
+    "lateral",
+    "facture-pro",
+    "facture-wax",
+    "facture-boutique",
+    "facture-luxe",
+    "facture-societe",
+    "carte-studio",
+    "carte-sombre",
+    "carte-moderne",
+    "carte-elegant",
+    "carte-luxe",
+    "carte-pastilles",
+    "carte-neon",
+    "carte-onyx",
+    "carte-executif",
+    "carte-ruban"
+  ],
+  "unlockAll": false,
   "essai": {
-    "actif": true,
+    "actif": false,
     "jours": 3
   },
   "filigrane": {
@@ -38,7 +59,7 @@
       "nom": "Pass semaine",
       "prix": "350 FCFA",
       "jours": 7,
-      "lien": "https://pay.soleaspay.com/link/5SHSUHNMFC",
+      "lien": "https://pay.soleaspay.com/link/8GPGICLZLZ",
       "populaire": false,
       "avantages": [
         "Tous les modèles premium débloqués pendant 7 jours",
@@ -52,7 +73,7 @@
       "nom": "Pass mois",
       "prix": "800 FCFA",
       "jours": 30,
-      "lien": "https://pay.soleaspay.com/link/5SHSUHNMFC",
+      "lien": "https://pay.soleaspay.com/link/8GPGICLZLZ",
       "populaire": true,
       "avantages": [
         "Tous les modèles premium débloqués pendant 30 jours",
